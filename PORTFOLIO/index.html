@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="intro">
+
+        <img src="image/mine.jpg.jpeg" alt="My Photo">
+
+        <h1>Yatham Pranathi</h1>
+
+        <h3>
+            B.Tech – Computer Science and Engineering
+        </h3>
+
+        <p>
+            Rajiv Gandhi University of Knowledge Technologies,
+            Nuzvid
+        </p>
+
+        <p>2nd Year Student</p>
+
+        <button onclick="nextPage()">
+            Explore My Portfolio
+        </button>
+
+    </div>
+
+<!-- SECOND PAGE: TECHNICAL SKILLS -->
+
+
+<!-- SECOND PAGE: TECHNICAL SKILLS & HACKATHONS -->
+
+<div class="second-page" id="skills">
+
+    <h1>Technical Skills</h1>
+    <p>My programming and development skills</p>
+
+    <div class="skills">
+
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">C Programming</div>
+        <div class="skill">SQL</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+
+    </div>
+
+
+    <div class="hackathon-section">
+
+        <h1>Hackathons & Projects</h1>
+
+        <p>
+            Learning, building and exploring innovative solutions
+            through hackathon experiences.
+        </p>
+
+
+        <!-- SIH 2025 -->
+
+        <div class="hackathon-card">
+
+            <h2>Smart India Hackathon 2025</h2>
+
+            <p class="year">2025</p>
+
+            <p>
+                Participated in Smart India Hackathon 2025
+                and worked on an innovative project idea.
+            </p>
+
+            <a href="presentations/SIH2025.pptx.pdf" download>
+                <button>Download 2025 PPT</button>
+            </a>
+
+        </div>
+
+
+        <!-- SIH 2026 -->
+
+        <div class="hackathon-card">
+
+            <h2>Smart India Hackathon 2026</h2>
+
+            <p class="year">2026</p>
+
+            <p>
+                Participated in Smart India Hackathon 2026
+                with KisanSetu – AI Agricultural Platform.
+            </p>
+
+            <p>
+                A digital platform designed to connect farmers
+                directly with consumers and bulk buyers.
+            </p>
+
+            <a href="presentations/SIH2026.pptx.pdf" download>
+                <button>Download 2026 PPT</button>
+            </a>
+
+            <a href="https://kisansetu-ai-agricultural-platform.ai.studio/"
+               target="_blank">
+                <button>Explore KisanSetu Prototype</button>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <button onclick="previousPage()">Previous</button>
+    <button onclick="nextPage()">Next</button>
+
+</div>
+
+
+<div class="third-page" id="creative">
+
+    <h1>Beyond Technology</h1>
+    <p>My Creative Skills & Interests</p>
+
+    <h2>Singing</h2>
+    <p>Music is one of my favourite ways to express myself.</p>
+
+    <img src="image/stage1.jpeg" alt="My singing photo">
+
+    <video controls>
+        <source src="videos/singing.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <h2>Poster Designing</h2>
+    <p>Some of my creative designing work.</p>
+
+    <img src="image/poster1.jpeg" alt="My poster design">
+
+    <h2>Video Editing</h2>
+    <p>My video editing work.</p>
+
+    <video controls>
+        <source src="videos/editing.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <br>
+
+    <button onclick="previousPage()">Previous</button>
+    <button onclick="nextPage()">Next</button>
+
+</div>
+
+<!-- FOURTH PAGE: MY RESUME -->
+
+<div class="fourth-page" id="resume">
+
+    <h1>My Resume</h1>
+
+    <p>Here is my professional resume.</p>
+
+    <!-- Resume Preview -->
+    <div class="resume-box">
+
+        <iframe 
+            src="resume/resume.pdf.pdf"
+            width="100%"
+            height="500px">
+        </iframe>
+
+    </div>
+
+    <!-- Download Resume -->
+    <a href="resume/resume.pdf.pdf" download>
+        <button>Download My Resume</button>
+    </a>
+
+    <br>
+
+    <button onclick="previousPage()">Previous</button>
+    <button onclick="goToContact()">Next</button>
+
+</div>
+
+<div class="fifth-page" id="contact">
+
+    <h1>Contact Me</h1>
+
+    <p>I'd love to connect and share ideas!</p>
+
+    <div class="contact-box">
+
+        <h3>Get in Touch</h3>
+
+        <p>
+            <strong>Email:</strong><br>
+            <a href="mailto:n230813@rguktn.ac.in">
+                n230813@rguktn.ac.in
+            </a>
+        </p>
+
+        <p>
+            <strong>Mobile:</strong><br>
+            <a href="tel:6300548502">
+                6300548502
+            </a>
+        </p>
+
+        <p>
+            <strong>Instagram:</strong><br>
+            <a href="https://www.instagram.com/pranathi_echoes18?jplx=aTVlNDR3d2lkMW9v"
+               target="_blank">
+                Visit My Instagram
+            </a>
+        </p>
+
+        <p>
+            <strong>LinkedIn:</strong><br>
+            <a href="https://lnkd.in/p/dS-_SbtF"
+               target="_blank">
+                Visit My LinkedIn
+            </a>
+        </p>
+
+    </div>
+
+    <button onclick="previousPage()">Previous</button>
+
+    <p class="thankyou">
+        Thank You for Visiting My Portfolio!
+    </p>
+
+</div>
+
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
